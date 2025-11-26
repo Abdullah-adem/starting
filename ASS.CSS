@@ -1,0 +1,137 @@
+*{
+    padding:0;
+    margin: 0;
+
+}
+.muuse{
+    background-color: orangered;
+    height: 100vh;
+}
+
+
+#boxone{
+    padding-left: 10px;
+    color: hwb(25 1% 5%);
+    width: 20px;
+    height: 40px;
+    font-size: medium;
+    padding-right:19px;
+    display: flex;
+    justify-content:space-around;
+  
+} 
+/* #boxone i{
+    font-size: 100%; */
+
+ .parent{
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    background-color:whitesmoke;
+ }
+
+#boxtwo ul {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    padding-top: 16px;
+    padding-right: 9px;
+    font-size: x-large;
+    padding-bottom: 1em;
+
+}
+#boxtwo ul li {
+    list-style: none;
+}
+
+   
+  
+/* .center{
+    color: whitesmoke;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 210px;
+    margin-right: 340px;
+    font-size: 130%;
+    flex-direction: column;
+} */
+
+ 
+/* #dhexe{
+    display: flex;
+    justify-content:end ;
+    margin-right: 370px;
+    /* color: white; */
+    /* background-color: whitesmoke; */
+    /* color: whitesmoke; */
+    
+/* } */
+/* #dhexe a {
+    color: whitesmoke;
+    display: flex;
+    justify-content: end;
+} */
+#gessey1{
+    display: flex;
+    justify-content: end;
+    width: 50px;
+    height: 0;
+   
+}
+/* .balog{
+    background-color: whitesmoke;
+    width: 400pxpx;
+    height: 100vh;
+} */
+
+#balog3{
+    color: aqua;
+}
+/* #hore{ */
+    /* color: whitesmoke;
+    display: flex;
+    
+    justify-content: start;
+    row-gap: 20%; */
+
+
+/* } */
+.parent2{
+    display: flex;
+    justify-content: center;
+    margin-top: 200px;
+    margin-left: 200px;
+    /* font-size: ; */
+    color: white;
+    padding-right: 200px;
+    gap: 60px;
+}
+#dhexe a{
+    padding-top: 200px;
+}
+#hore1 img{
+    border-top-left-radius: 16px;
+    border-top-right-radius: 16px;
+}
+#hore{
+    font-size: 150%;
+    padding-bottom: 1em;
+}
+.WEYNE{
+    display: flex;
+    justify-content: space-around;
+    height: 100vh;
+    margin-top: 10%;
+}
+
+
+
+
+
+
+
+   
+
+
+

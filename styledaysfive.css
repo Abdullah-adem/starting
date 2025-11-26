@@ -1,0 +1,27 @@
+.box{
+    width: 200px;
+    height: 200px; 
+    background-color: blue;
+    color: white;
+    font-size: 2em;
+    justify-content: center;
+    display: flex;
+    /* justify-content: center; */
+  
+}
+.parent{
+   display: flex;
+   justify-content: center;
+   column-gap: 30px;
+   row-gap: 30px;
+   flex-wrap: center;
+   height: 100vh;
+   align-items: start;
+   flex-direction: row ;
+   align-content: space-evenly;
+
+
+
+ 
+   
+}

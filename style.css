@@ -1,0 +1,66 @@
+.parent{
+    background-color: rgb(198, 35, 174);
+    padding: 50px;
+    width: 110px;
+    padding-top: 20px;
+    border-radius: 20px;
+    /* display: flex; */
+  
+  
+}
+#parentone{
+     background-color: rgb(198, 35, 174);
+    padding: 50px;
+    width: 110px;
+    padding-top: 20px;
+
+    border-radius: 20px;
+}
+#parenttwo{
+     background-color: rgb(198, 35, 174);
+    padding: 50px;
+    width: 110px;
+    padding-top: 20px;
+    
+    border-radius: 20px;
+
+}
+#boxone{
+    /* color: rgb(244, 204, 7); */
+color: #ffea00;
+  margin-bottom: 10px;
+}
+
+
+#boxtwo, p{
+  font-size: 16px;
+  color: #ddd;
+  margin-bottom: 15px;
+  
+}
+
+span{
+  font-size: 29px;
+  color: #ddd;
+}
+#boxfive{
+    background-color: #ddd;
+    color: black;
+    border-radius: 20px;
+    padding-left: 20px;
+    height: 16px;
+    
+    margin-top: 50px;
+    
+}
+#boxfour{
+     padding-left: 0%;
+}
+body {
+  background: #f3f3f3;
+  display: flex;
+  justify-content: space-around;
+ 
+}
+    
+  
